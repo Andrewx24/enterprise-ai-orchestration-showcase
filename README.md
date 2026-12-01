@@ -11,13 +11,16 @@ Examples of production-grade AI agent systems with governance, evaluation, obser
 
 ## Contents
 
-- `multi_agent/` — Supervisor + specialist agents with evaluation and audit log
+- `multi_agent/main.py` — Supervisor + specialist agents with evaluation and audit log
+- `multi_agent/guardrails.py` — Guardrails and human escalation
+- `ARCHITECTURE.md` — Control points and enterprise requirement mapping
 
 ## Quick start
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
 python multi_agent/main.py
+python multi_agent/guardrails.py
 ```
 
 ## Audience
