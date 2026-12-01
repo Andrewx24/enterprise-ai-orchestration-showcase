@@ -11,13 +11,13 @@ Examples of production-grade AI agent systems with governance, evaluation, obser
 
 ## Contents
 
-- `multi_agent/` — Supervisor + specialist agents with evaluation and audit (starter)
+- `multi_agent/` — Supervisor + specialist agents with evaluation and audit log
 
 ## Quick start
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-# Add example code in multi_agent/
+python multi_agent/main.py
 ```
 
 ## Audience
